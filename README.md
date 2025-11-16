@@ -1,0 +1,1 @@
+my first mcp_server which i connect with claude and which is a sticky notes u can save the points of anything from anywhere and just by propmting no need to run the code in local anything 
